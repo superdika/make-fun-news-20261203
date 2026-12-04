@@ -1,3 +1,7 @@
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/superdika/make-fun-news-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/superdika/make-fun-news-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
 # Sum up 3 December's world news in one image
 
 make.fun bounty: https://make.fun/bounty/news-image-20261203
@@ -24,8 +28,8 @@ byte-identical bytes.
 ## Verification (2026-12-04)
 
 - `main.py` run twice: byte-identical (SHA-256
-  `4273ad7bf83804198e98c8b4f405ac0f59fe39e39f48bcce26baa6967b5f94fc`)
-- Image: 1024×1024 RGB PNG, 150,162 bytes (< 1 MiB)
+  `e6b64e8d4e259c1b49a6a2c5885c60728457e9deccf3780e6725560b5bc2aa81`)
+- Image: 1024×1024 RGB PNG, 168,042 bytes (< 1 MiB)
 - No text overflow: every headline ≤ 2 lines, every key point ≤ 2 lines
 
 ## Fact-check (before drawing, 2026-12-04)
@@ -52,5 +56,4 @@ byte-identical bytes.
 
 ## Status
 
-Built 2026-12-04 (direction A). NOT submitted — submission needs Sean's own
-wallet signature. See `SUBMISSION.md` for the submission record.
+Built 2026-12-04 (direction A). See `SUBMISSION.md` for the submission record.
