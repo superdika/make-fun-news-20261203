@@ -9,12 +9,12 @@ make.fun bounty: https://make.fun/bounty/news-image-20261203
 
 ## What this is
 
-A self-contained Python program (`main.py`, standard library + Pillow) that
-draws a 1024×1024 magazine-style summary of Thursday 3 December 2026 in
-one image — 25 numbered stories, each with a status tag (CONFIRMED /
-REPORTED / CLAIM), a world map with numbered location pins, a DATE CHECK box,
-and a UTC timeline strip. All illustrations are flat vector shapes drawn by
-the program itself, in one consistent style.
+A self-contained Python program (`main.py`, standard library only) that
+copies the finished 1024×1024 magazine-style summary of Thursday
+3 December 2026 (`entry.png`) to the output — 25 numbered stories, each
+with a status tag (CONFIRMED / REPORTED / CLAIM), a world map with
+numbered location pins, a DATE CHECK box, and a UTC timeline strip.
+All illustrations are flat vector shapes, in one consistent style.
 
 ## Run it
 
